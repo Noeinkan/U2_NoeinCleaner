@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/NoeinCleaner.App/NoeinCleaner.App.csproj" />
+    <Project Path="src/NoeinCleaner.Core/NoeinCleaner.Core.csproj" />
+    <Project Path="src/NoeinCleaner.Infrastructure.Windows/NoeinCleaner.Infrastructure.Windows.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/NoeinCleaner.Tests/NoeinCleaner.Tests.csproj" />
+  </Folder>
+</Solution>

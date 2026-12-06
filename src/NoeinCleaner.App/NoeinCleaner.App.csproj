@@ -1,0 +1,18 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <AssemblyName>NoeinCleaner</AssemblyName>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <!-- WPF0001: Fluent ThemeMode is marked experimental in .NET 10. CA1515: WPF needs public view models. -->
+    <NoWarn>$(NoWarn);WPF0001;CA1515</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\NoeinCleaner.Core\NoeinCleaner.Core.csproj" />
+    <ProjectReference Include="..\NoeinCleaner.Infrastructure.Windows\NoeinCleaner.Infrastructure.Windows.csproj" />
+  </ItemGroup>
+
+</Project>

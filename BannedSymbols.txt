@@ -1,0 +1,29 @@
+M:System.IO.File.Delete(System.String);SAFETY: deletion is disabled until milestone M2 review. See SECURITY.md.
+M:System.IO.Directory.Delete(System.String);SAFETY: deletion is disabled until milestone M2 review. See SECURITY.md.
+M:System.IO.Directory.Delete(System.String,System.Boolean);SAFETY: deletion is disabled until milestone M2 review. See SECURITY.md.
+M:System.IO.FileSystemInfo.Delete;SAFETY: deletion is disabled until milestone M2 review. See SECURITY.md.
+M:System.IO.FileInfo.Delete;SAFETY: deletion is disabled until milestone M2 review. See SECURITY.md.
+M:System.IO.DirectoryInfo.Delete;SAFETY: deletion is disabled until milestone M2 review. See SECURITY.md.
+M:System.IO.DirectoryInfo.Delete(System.Boolean);SAFETY: deletion is disabled until milestone M2 review. See SECURITY.md.
+M:System.IO.File.Move(System.String,System.String);SAFETY: moving files is a destructive operation. See SECURITY.md.
+M:System.IO.File.Move(System.String,System.String,System.Boolean);SAFETY: moving files is a destructive operation. See SECURITY.md.
+M:System.IO.Directory.Move(System.String,System.String);SAFETY: moving folders is a destructive operation. See SECURITY.md.
+M:System.IO.FileInfo.MoveTo(System.String);SAFETY: moving files is a destructive operation. See SECURITY.md.
+M:System.IO.FileInfo.MoveTo(System.String,System.Boolean);SAFETY: moving files is a destructive operation. See SECURITY.md.
+M:System.IO.DirectoryInfo.MoveTo(System.String);SAFETY: moving folders is a destructive operation. See SECURITY.md.
+M:System.IO.File.Replace(System.String,System.String,System.String);SAFETY: overwriting files is a destructive operation. See SECURITY.md.
+M:System.IO.File.Replace(System.String,System.String,System.String,System.Boolean);SAFETY: overwriting files is a destructive operation. See SECURITY.md.
+M:System.IO.FileInfo.Replace(System.String,System.String);SAFETY: overwriting files is a destructive operation. See SECURITY.md.
+M:System.IO.FileInfo.Replace(System.String,System.String,System.Boolean);SAFETY: overwriting files is a destructive operation. See SECURITY.md.
+T:Microsoft.VisualBasic.FileIO.FileSystem;SAFETY: bypasses the deletion ban. See SECURITY.md.
+M:System.Diagnostics.Process.Start(System.String);SAFETY: launching processes (cmd, del, winget) needs review. See SECURITY.md.
+M:System.Diagnostics.Process.Start(System.String,System.String);SAFETY: launching processes (cmd, del, winget) needs review. See SECURITY.md.
+M:System.Diagnostics.Process.Start(System.Diagnostics.ProcessStartInfo);SAFETY: launching processes (cmd, del, winget) needs review. See SECURITY.md.
+M:System.Diagnostics.Process.Start;SAFETY: launching processes (cmd, del, winget) needs review. See SECURITY.md.
+T:System.Net.Http.HttpClient;SAFETY: no network access without explicit user request. See SECURITY.md.
+T:System.Net.WebClient;SAFETY: no network access without explicit user request. See SECURITY.md.
+T:System.Net.Sockets.Socket;SAFETY: no network access without explicit user request. See SECURITY.md.
+T:System.Net.Sockets.TcpClient;SAFETY: no network access without explicit user request. See SECURITY.md.
+T:System.Net.Sockets.UdpClient;SAFETY: no network access without explicit user request. See SECURITY.md.
+T:Microsoft.Win32.Registry;SAFETY: registry access is out of scope until M4 review; never registry cleaning. See SECURITY.md.
+T:Microsoft.Win32.RegistryKey;SAFETY: registry access is out of scope until M4 review; never registry cleaning. See SECURITY.md.

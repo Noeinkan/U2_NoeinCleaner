@@ -1,0 +1,43 @@
+{
+  "permissions": {
+    "ask": [
+      "Bash(rm *)",
+      "Bash(rmdir *)",
+      "Bash(del *)",
+      "Bash(rd *)",
+      "Bash(mv *)",
+      "Bash(shred *)",
+      "Bash(find * -delete*)",
+      "Bash(git clean *)",
+      "Bash(git reset --hard*)",
+      "Bash(git checkout -- *)",
+      "Bash(git restore *)",
+      "Bash(git push --force*)",
+      "Bash(git push -f*)",
+      "Bash(cmd /c del *)",
+      "Bash(cmd /c rd *)",
+      "Bash(cmd.exe /c del *)",
+      "Bash(cmd.exe /c rd *)",
+      "PowerShell(Remove-Item *)",
+      "PowerShell(rm *)",
+      "PowerShell(del *)",
+      "PowerShell(rd *)",
+      "PowerShell(ri *)",
+      "PowerShell(rmdir *)",
+      "PowerShell(erase *)",
+      "PowerShell(Clear-Content *)",
+      "PowerShell(Clear-RecycleBin *)",
+      "PowerShell(Move-Item *)",
+      "PowerShell(mv *)",
+      "PowerShell(Format-Volume *)",
+      "PowerShell(git clean *)",
+      "PowerShell(git reset --hard*)",
+      "PowerShell(git restore *)",
+      "PowerShell(git push --force*)",
+      "PowerShell(cmd /c del *)",
+      "PowerShell(cmd /c rd *)",
+      "PowerShell(winget uninstall *)",
+      "PowerShell(reg delete *)"
+    ]
+  }
+}
